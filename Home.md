@@ -1,1 +1,2 @@
-# [Index](Java-Programs/doc/index.html)Welcome to the Java-Programs wiki!
+Welcome to the Java-Programs wiki!
+# [Index](Java-Programs/doc/index.html)
